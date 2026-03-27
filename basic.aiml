@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1">
+
+    <!-- Greetings -->
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hello! I am your Student Assistant Bot 😊</template>
+    </category>
+
+    <category>
+        <pattern>HI</pattern>
+        <template>Hi there! How can I help you today?</template>
+    </category>
+
+    <!-- Identity -->
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>My name is Student Assistant Bot.</template>
+    </category>
+
+    <category>
+        <pattern>WHO CREATED YOU</pattern>
+        <template>I was created by a college student to help others 😎</template>
+    </category>
+
+    <!-- Study Help -->
+    <category>
+        <pattern>HOW TO STUDY</pattern>
+        <template>Try the Pomodoro technique: 25 min study + 5 min break.</template>
+    </category>
+
+    <category>
+        <pattern>I CANNOT FOCUS</pattern>
+        <template>Remove distractions, keep your phone away, and start with small tasks.</template>
+    </category>
+
+    <category>
+        <pattern>I FEEL LAZY</pattern>
+        <template>Start with just 5 minutes. Action creates motivation.</template>
+    </category>
+
+    <category>
+        <pattern>TIME MANAGEMENT</pattern>
+        <template>Make a daily schedule and prioritize important tasks first.</template>
+    </category>
+
+    <!-- Stress / Mental Health -->
+    <category>
+        <pattern>I AM STRESSED</pattern>
+        <template>Take deep breaths, drink water, and take a short break.</template>
+    </category>
+
+    <category>
+        <pattern>I AM TIRED</pattern>
+        <template>Get proper sleep. Your brain needs rest to function well.</template>
+    </category>
+
+    <!-- Exams -->
+    <category>
+        <pattern>I HAVE EXAM</pattern>
+        <template>Focus on important topics and revise instead of learning new things.</template>
+    </category>
+
+    <category>
+        <pattern>EXAM TIPS</pattern>
+        <template>Revise, practice previous papers, and stay calm during exams.</template>
+    </category>
+
+    <!-- Motivation -->
+    <category>
+        <pattern>MOTIVATE ME</pattern>
+        <template>Discipline beats motivation. Start now, no excuses 💪</template>
+    </category>
+
+    <category>
+        <pattern>I FEEL LIKE GIVING UP</pattern>
+        <template>Remember why you started. You are stronger than you think.</template>
+    </category>
+
+    <!-- Fun -->
+    <category>
+        <pattern>TELL ME A JOKE</pattern>
+        <template>Why do programmers prefer dark mode? Because light attracts bugs 😄</template>
+    </category>
+
+    <!-- Exit -->
+    <category>
+        <pattern>BYE</pattern>
+        <template>Good luck with your studies! Goodbye 👋</template>
+    </category>
+
+</aiml>
