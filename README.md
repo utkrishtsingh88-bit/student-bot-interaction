@@ -1,5 +1,5 @@
 # 🎓 Student Assistant Chatbot (AIML)
-📘 Digital Literacy Portfolio
+📘 AIML project
 👨‍🎓 Student Details
 - Name: UTKRISHT SINGH
 - Registration Number: 25BAI11003
