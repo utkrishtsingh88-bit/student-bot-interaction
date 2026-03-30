@@ -1,92 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="1.0.1">
 
-    <!-- Greetings -->
+    <!-- Greeting -->
     <category>
         <pattern>HELLO</pattern>
-        <template>Hello! I am your Student Assistant Bot 😊</template>
+        <template>Hello 😊 I'm your Student Assistant. Tell me what's bothering you.</template>
     </category>
 
     <category>
         <pattern>HI</pattern>
-        <template>Hi there! How can I help you today?</template>
+        <template>Hi! I'm here to help you. What’s going on?</template>
     </category>
 
     <!-- Identity -->
     <category>
-        <pattern>WHAT IS YOUR NAME</pattern>
-        <template>My name is Student Assistant Bot.</template>
+        <pattern>WHO ARE YOU</pattern>
+        <template>I am your student assistant chatbot, designed to help with study, stress, and motivation.</template>
     </category>
 
-    <category>
-        <pattern>WHO CREATED YOU</pattern>
-        <template>I was created by a college student to help others 😎</template>
-    </category>
-
-    <!-- Study Help -->
-    <category>
-        <pattern>HOW TO STUDY</pattern>
-        <template>Try the Pomodoro technique: 25 min study + 5 min break.</template>
-    </category>
-
-    <category>
-        <pattern>I CANNOT FOCUS</pattern>
-        <template>Remove distractions, keep your phone away, and start with small tasks.</template>
-    </category>
-
-    <category>
-        <pattern>I FEEL LAZY</pattern>
-        <template>Start with just 5 minutes. Action creates motivation.</template>
-    </category>
-
-    <category>
-        <pattern>TIME MANAGEMENT</pattern>
-        <template>Make a daily schedule and prioritize important tasks first.</template>
-    </category>
-
-    <!-- Stress / Mental Health -->
+    <!-- Stress -->
     <category>
         <pattern>I AM STRESSED</pattern>
-        <template>Take deep breaths, drink water, and take a short break.</template>
+        <template>I understand. Take a deep breath. Can you tell me what exactly is stressing you?</template>
     </category>
 
     <category>
-        <pattern>I AM TIRED</pattern>
-        <template>Get proper sleep. Your brain needs rest to function well.</template>
+        <pattern>I AM STRESSED ABOUT EXAMS</pattern>
+        <template>That’s very common. Start by listing important topics and revise them one by one. Avoid trying to cover everything at once.</template>
     </category>
 
-    <!-- Exams -->
+    <!-- Focus Issues -->
     <category>
-        <pattern>I HAVE EXAM</pattern>
-        <template>Focus on important topics and revise instead of learning new things.</template>
+        <pattern>I CANNOT FOCUS</pattern>
+        <template>Let’s fix that step by step: remove distractions, keep your phone away, and start with just 10 minutes of study.</template>
     </category>
 
     <category>
-        <pattern>EXAM TIPS</pattern>
-        <template>Revise, practice previous papers, and stay calm during exams.</template>
+        <pattern>I GET DISTRACTED</pattern>
+        <template>Try studying in short sessions and keep your environment clean. Even small changes can improve focus.</template>
     </category>
 
     <!-- Motivation -->
     <category>
-        <pattern>MOTIVATE ME</pattern>
-        <template>Discipline beats motivation. Start now, no excuses 💪</template>
+        <pattern>I FEEL DEMOTIVATED</pattern>
+        <template>That’s okay. Motivation comes and goes. Focus on discipline — even 10 minutes of effort is progress.</template>
     </category>
 
     <category>
         <pattern>I FEEL LIKE GIVING UP</pattern>
-        <template>Remember why you started. You are stronger than you think.</template>
+        <template>You’ve come this far for a reason. Take a break, reset your mind, and start again slowly.</template>
+    </category>
+
+    <!-- Laziness -->
+    <category>
+        <pattern>I FEEL LAZY</pattern>
+        <template>Start small. Just open your book and study for 5 minutes. Action creates momentum.</template>
+    </category>
+
+    <!-- Time Management -->
+    <category>
+        <pattern>I CANNOT MANAGE TIME</pattern>
+        <template>Create a simple schedule: divide your day into study, rest, and revision. Keep it realistic.</template>
+    </category>
+
+    <category>
+        <pattern>TIME MANAGEMENT</pattern>
+        <template>Prioritize your tasks. Do the most important work when your energy is highest.</template>
+    </category>
+
+    <!-- Exams -->
+    <category>
+        <pattern>I HAVE EXAM TOMORROW</pattern>
+        <template>Focus on revision only. Don’t start new topics. Stay calm and get proper sleep.</template>
+    </category>
+
+    <category>
+        <pattern>EXAM TIPS</pattern>
+        <template>Revise key concepts, practice questions, and stay confident. You know more than you think.</template>
+    </category>
+
+    <!-- Mental Support -->
+    <category>
+        <pattern>I FEEL OVERWHELMED</pattern>
+        <template>Break your tasks into smaller steps. You don’t need to do everything at once.</template>
+    </category>
+
+    <category>
+        <pattern>I AM ANXIOUS</pattern>
+        <template>Try slow breathing: inhale for 4 seconds, hold for 4, exhale for 4. Repeat a few times.</template>
+    </category>
+
+    <category>
+        <pattern>I AM SAD</pattern>
+        <template>I’m here for you. Try talking to a friend or taking a short walk. You don’t have to handle everything alone.</template>
+    </category>
+
+    <!-- Productivity -->
+    <category>
+        <pattern>HOW TO BE PRODUCTIVE</pattern>
+        <template>Focus on one task at a time, avoid multitasking, and take regular breaks.</template>
+    </category>
+
+    <!-- Help -->
+    <category>
+        <pattern>I NEED HELP</pattern>
+        <template>I’m here to help. Tell me what problem you're facing.</template>
     </category>
 
     <!-- Fun -->
     <category>
         <pattern>TELL ME A JOKE</pattern>
-        <template>Why do programmers prefer dark mode? Because light attracts bugs 😄</template>
+        <template>Why do students hate exams? Because they bring too many questions 😄</template>
+    </category>
+
+    <!-- Fallback -->
+    <category>
+        <pattern>*</pattern>
+        <template>I understand. Can you explain your problem a bit more so I can help better?</template>
     </category>
 
     <!-- Exit -->
     <category>
         <pattern>BYE</pattern>
-        <template>Good luck with your studies! Goodbye 👋</template>
+        <template>Take care! Keep working hard, you’ve got this 💪</template>
     </category>
 
 </aiml>
+ 
